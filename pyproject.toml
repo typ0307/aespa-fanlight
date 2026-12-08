@@ -1,0 +1,12 @@
+[project]
+name = "aespa-fanlight"
+version = "0.1.0"
+description = "BLE RGB control sample for aespa OFL01/OFL02 fanlights"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bleak>=3.1.0",
+]
+
+[tool.uv]
+package = false
